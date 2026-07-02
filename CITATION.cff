@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata from this file."
+title: "NDFTTest: Direct NDFT benchmarks for segmented hybrid MRI"
+type: software
+authors:
+
+* family-names: Gholam
+  given-names: James
+* family-names: Luo
+  given-names: Tianrui
+* family-names: O'Halloran
+  given-names: Rafael
+* family-names: Cercignani
+  given-names: Mara
+* family-names: Jones
+  given-names: Derek K
+  repository-code: "https://github.com/JAgho/NDFTTest"
+  abstract: "Julia benchmark code comparing precomputed direct nonuniform discrete Fourier transform matrices with NUFFT implementations for shot-resolved hybrid MRI reconstruction operators."
+  keywords:
+* MRI
+* magnetic resonance imaging
+* NDFT
+* NUFFT
+* Julia
+* CUDA
+* benchmarking
+* non-Cartesian MRI
+* segmented MRI
+  license: MIT
+  version: "0.1.0"
+  date-released: "2026-07-02"
+  preferred-citation:
+  type: article
+  title: "Direct Nonuniform Fourier Operators for Segmented MRI"
+  authors:
+
+  * family-names: Gholam
+    given-names: James
+  * family-names: Luo
+    given-names: Tianrui
+  * family-names: O'Halloran
+    given-names: Rafael
+  * family-names: Cercignani
+    given-names: Mara
+  * family-names: Jones
+    given-names: Derek K
+    year: 2026
