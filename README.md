@@ -118,8 +118,6 @@ If you use this code, please cite the associated manuscript:
 
 > Gholam J, Luo T, O'Halloran R, Cercignani M, Jones DK. Direct Nonuniform Fourier Operators for Segmented MRI.
 
-A citable archived release should be created for the submitted version of this repository, for example through Zenodo, and the DOI should be added here once available.
-
 ## License
 
-Add license information here before submission.
+This code is licensed under an MIT license
